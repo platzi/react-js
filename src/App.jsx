@@ -1,5 +1,5 @@
 import { Header } from "./components/Header";
-import { SearchBar } from "./components/SearchBar";
+import { Hero } from "./components/Hero";
 import { PropertyList } from "./components/PropertyList";
 
 function App() {
@@ -8,12 +8,24 @@ function App() {
       <Header />
 
       <main className="main-content">
-        <section className="hero">
-          <h2>Encuentra tu próximo alojamiento</h2>
-          <p>Explora lugares únicos para quedarte en tu próxima aventura.</p>
+        <Hero />
+
+        <section className="search-box">
+          <label>
+            Ciudad
+            <input type="text" placeholder="Santiago, Chile" />
+          </label>
+          <label>
+            Tipo
+            <input type="text" placeholder="Apartamento" />
+          </label>
+          <label>
+            Huéspedes
+            <input type="number" placeholder="2" />
+          </label>
+          <button>Buscar</button>
         </section>
 
-        <SearchBar />
         <PropertyList />
       </main>
     </div>
