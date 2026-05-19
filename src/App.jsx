@@ -12,10 +12,7 @@ function App() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    setIsLoading(true);
-    setError(null);
-
-    setTimeout(() => {
+    const timerId = setTimeout(() => {
       try {
         setPropertyList(properties);
       } catch {
@@ -24,6 +21,8 @@ function App() {
         setIsLoading(false);
       }
     }, 1000);
+
+    return () => clearTimeout(timerId);
   }, []);
 
   const filteredProperties = filterProperties(propertyList, search);
