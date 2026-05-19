@@ -47,35 +47,41 @@ main {
 }
 
 .hero {
-  min-height: 320px;
+  min-height: 400px;
   display: flex;
-  align-items: end;
-  padding: 2rem;
-  color: #0f172a;
+  align-items: flex-end;
+  padding: 3rem 2rem;
+  color: #eff3f8;
   border-radius: 2rem;
   background:
-    linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.65)),
+    linear-gradient(180deg, rgba(15, 23, 42, 0.3), rgba(15, 23, 42, 0.85)),
     url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e")
       center/cover;
 }
 
 .eyebrow {
-  margin: 0 0 0.75rem;
+  margin: 0 0 1rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
+  font-size: 0.85rem;
+  color: #98ca3f;
 }
 
 .hero h2 {
   max-width: 640px;
-  margin: 0 0 0.5rem;
-  font-size: clamp(2rem, 6vw, 4rem);
+  margin: 0 0 1rem;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  font-weight: 800;
 }
 
 .hero p {
-  max-width: 560px;
+  max-width: 480px;
   margin: 0;
   font-size: 1.1rem;
+  line-height: 1.6;
+  color: #becde3;
 }
 
 .search-box {
@@ -142,6 +148,12 @@ main {
   background: #121f3d;
   border-radius: 1rem;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.property-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
 }
 
 .property-card img {
