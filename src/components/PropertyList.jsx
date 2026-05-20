@@ -1,7 +1,7 @@
 import { PropertyCard } from "./PropertyCard";
 
 export function PropertyList({ properties }) {
-  if (properties.length === 0) {
+    if (properties.length === 0) {
     return (
       <section className="properties-section">
         <h3>Alojamientos disponibles</h3>

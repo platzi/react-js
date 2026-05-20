@@ -4,6 +4,7 @@ import { SearchBar } from "./components/SearchBar";
 import { PropertyList } from "./components/PropertyList";
 import { properties } from "./data/properties";
 
+
 function App() {
   return (
     <div className="app">
