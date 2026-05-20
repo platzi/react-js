@@ -1,12 +1,24 @@
 export function SearchBar({ value, onChange }) {
   return (
     <section className="search-section">
-      <input
-        type="text"
-        placeholder="Buscar por ciudad"
-        value={value}
-        onChange={(event) => onChange(event.target.value)}
-      />
+      <label>
+        Ciudad
+        <input
+          type="text"
+          placeholder="Santiago, Chile"
+          value={value}
+          onChange={(event) => onChange(event.target.value)}
+        />
+      </label>
+      <label>
+        Tipo
+        <input type="text" placeholder="Apartamento" />
+      </label>
+      <label>
+        Huéspedes
+        <input type="number" placeholder="2" />
+      </label>
+      <button>Buscar</button>
     </section>
   );
 }
