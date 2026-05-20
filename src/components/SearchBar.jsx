@@ -29,7 +29,7 @@ export function SearchBar() {
           Huéspedes
           <input type="number" placeholder="2" />
         </label>
-        <button type="submit">Buscar</button>
+        <button>Buscar</button>
       </form>
       <p className="current-search">
         Resultados de búsqueda: <strong>{searchedCity || "Sin búsqueda"}</strong>
