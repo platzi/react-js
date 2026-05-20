@@ -46,5 +46,13 @@ export const properties = [
     price: 200,
     image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6",
     type: "Villa"
+  },
+  {
+    id: 7,
+    title: "Villa con piscina 2",
+    location: "Cancún, México",
+    price: 200,
+    image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6",
+    type: "Villa"
   }
 ];
