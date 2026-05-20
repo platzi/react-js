@@ -3,7 +3,10 @@ import { PropertyCard } from "./PropertyCard";
 export function PropertyList() {
   return (
     <section className="properties-section">
-      <h3>Alojamientos disponibles</h3>
+      <div className="section-title">
+        <h3>Alojamientos disponibles</h3>
+        <p>Primera versión construida solo con HTML y CSS.</p>
+      </div>
       <div className="properties-grid">
         <PropertyCard
           title="Apartamento moderno"
