@@ -6,6 +6,7 @@ import { PropertyList } from "./components/PropertyList";
 import { properties } from "./data/properties";
 
 function App() {
+  const [city, setCity] = useState("");
   const [search, setSearch] = useState("");
   const [propertyList, setPropertyList] = useState([]);
 
@@ -33,9 +34,14 @@ function App() {
         <Hero />
 
         <SearchBar
-          value={search}
-          onChange={setSearch}
-          onClear={() => setSearch("")}
+          value={city}
+          searchedValue={search}
+          onChange={setCity}
+          onSearch={setSearch}
+          onClear={() => {
+            setCity("");
+            setSearch("");
+          }}
         />
         <PropertyList properties={filteredProperties} />
       </main>
