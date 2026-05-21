@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState, useEffect } from "react";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { SearchBar } from "./components/SearchBar";
@@ -8,15 +8,15 @@ import { properties } from "./data/properties";
 function App() {
   const [city, setCity] = useState("");
   const [search, setSearch] = useState("");
-  const [propertyList, setPropertyList] = useState([]);
+  const [propertiesFromAPI, setPropertiesFromAPI] = useState([]);
 
   useEffect(() => {
     setTimeout(() => {
-      setPropertyList(properties);
+      setPropertiesFromAPI(properties);
     }, 1000);
   }, []);
 
-  const filteredProperties = propertyList.filter((property) => {
+  const filteredProperties = propertiesFromAPI.filter((property) => {
     const searchText = search.toLowerCase();
 
     return (
