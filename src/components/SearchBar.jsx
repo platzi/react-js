@@ -3,12 +3,23 @@ export function SearchBar({ value, onChange }) {
     <section className="search-section">
       <label>
         Ciudad
-        <input
-          type="text"
-          placeholder="Santiago, Chile"
-          value={value}
-          onChange={(event) => onChange(event.target.value)}
-        />
+        <span className="city-input-wrapper">
+          <input
+            type="text"
+            placeholder="Santiago, Chile"
+            value={value}
+            onChange={(event) => onChange(event.target.value)}
+          />
+          {value && (
+            <button
+              className="clear-city-button"
+              type="button"
+              onClick={() => onChange("")}
+            >
+              ×
+            </button>
+          )}
+        </span>
       </label>
       <label>
         Tipo
