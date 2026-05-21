@@ -1,4 +1,5 @@
 import { useState } from "react";
+
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { SearchBar } from "./components/SearchBar";
@@ -25,7 +26,7 @@ function App() {
       <main className="main-content">
         <Hero />
 
-        <SearchBar value={search} onChange={setSearch} />
+        <SearchBar onSearch={setSearch} />
         <PropertyList properties={filteredProperties} />
       </main>
     </div>
