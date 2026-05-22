@@ -8,25 +8,25 @@ import { properties } from "./data/properties";
 function App() {
   const [city, setCity] = useState("");
   const [search, setSearch] = useState("");
-  const [propertyList, setPropertyList] = useState([]);
+  const [propertiesFromAPI, setPropertiesFromAPI] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState(null);
 
   useEffect(() => {
     const timerId = setTimeout(() => {
       try {
-        setPropertyList(properties);
+        setPropertiesFromAPI(properties);
       } catch {
         setError("No pudimos cargar las propiedades.");
       } finally {
         setIsLoading(false);
       }
-    }, 1000);
+    }, 4000);
 
     return () => clearTimeout(timerId);
   }, []);
 
-  const filteredProperties = propertyList.filter((property) => {
+  const filteredProperties = propertiesFromAPI.filter((property) => {
     const searchText = search.toLowerCase();
 
     return (
@@ -53,7 +53,6 @@ function App() {
             setSearch("");
           }}
         />
-
         {isLoading && <p>Cargando propiedades...</p>}
 
         {error && <p>{error}</p>}
